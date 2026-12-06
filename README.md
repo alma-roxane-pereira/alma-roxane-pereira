@@ -116,12 +116,9 @@ Passionate about building innovative, practical solutions through **software dev
 
 ## 🐍 Watch My Contributions Get Eaten!
 
-\<div align="center">
-
-
-
-\</div>
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/alma-roxane/alma-roxane/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</div>
 ---
 
 ## 🏆 GitHub Trophies
