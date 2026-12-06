@@ -3,14 +3,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi,%20I'm%20Alma%20👋&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Student%20%7C%20ML%20Enthusiast%20%7C%20Lifelong%20Learner&descSize=18&descAlignY=60" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&width=700&lines=Building+practical+software+%26+ML+solutions;Learning+containers%2C+Kubernetes+%26+cloud-native;Exploring+AI+in+software+engineering;Making+my+open-source+contributions+count" alt="Typing animation" />
+  <img src="https://demolab.com" alt="Typing animation" />
 </a>
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alma-roxane-pereira-818846296)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:almaroxane27@gmail.com)
-![Profile Views](https://visitcount.itsvg.in/api?id=alma-roxane&icon=2&color=5)
+
 
 </div>
 
@@ -28,23 +28,23 @@
 ## 🔥 GitHub Streak
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alma-roxane&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=alma-roxane&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ## 🐍 Contribution Snake
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alma-roxane/alma-roxane/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alma-roxane/alma-roxane/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/alma-roxane/alma-roxane/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+    <img alt="Contribution snake" src="https://githubusercontent.com" />
   </picture>
 </div>
 
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alma-roxane&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph" alt="Contribution graph" width="100%" />
+  <img src="https://vercel.app" alt="Contribution graph" width="100%" />
 </div>
 
 ---
@@ -54,8 +54,7 @@
 | Project | What it does | Tech |
 | :--- | :--- | :--- |
 | **[Docker Image Optimizer](#)** | Makes Docker images smaller and faster to ship. | `Docker` |
-| **[PhishGuard AI contribution](https://github.com/omobolajiadeyan/phishguard-ai)** | Regression benchmark for an offline phishing-detection CLI. | `Python` |
-| **[Project Name 3](#)** | One sentence on the problem it solves. | `Your` `Stack` |
+| **[TrustECG](#)** | Multimodal Arrythmia Classification and XAI | `` |
 
 > Replace each `#` with the real repository link.
 
@@ -110,14 +109,14 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alma-roxane&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alma-roxane&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+  <img height="165" src="https://vercel.app" alt="GitHub stats" />
+  <img height="165" src="https://vercel.app" alt="Top languages" />
 </div>
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alma-roxane&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub trophies" />
+  <img src="https://vercel.app" alt="GitHub trophies" />
 </div>
 
 ---
